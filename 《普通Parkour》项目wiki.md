@@ -18,3 +18,6 @@
 
 # 参考资料
 
+http://blog.csdn.net/zyy173533832/article/details/38224363
+
+http://cn.cocos2d-x.org/tutorial/
