@@ -16,6 +16,12 @@
 
 ![](http://s14.sinaimg.cn/orignal/001ppe9Wgy6RbG1IFJj4d&690)
 
+## 2015/04/03
+
+添加了障碍物和金币，实现人物与金币的碰撞检测，人物碰到金币，金币会消失。
+
+![](http://s12.sinaimg.cn/middle/001ppe9Wgy6RexNQfaP2b&690)
+
 # 参考资料
 
 http://blog.csdn.net/zyy173533832/article/details/38224363
